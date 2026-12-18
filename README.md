@@ -35,9 +35,9 @@ This project presents an easy-to-understand management dashboard for reviewing A
 
 ## 5. Dashboard preview
 
-![Amazon India Sales Dashboard](screenshots/dashboard.png)
+![Amazon India Sales Dashboard](dashboard.png)
 
-The working Excel dashboard is in `dashboard/Amazon_India_Dashboard.xlsx`. The PDF export is in `screenshots/dashboard.pdf`.
+The working Excel dashboard is in `Amazon_India_Dashboard.xlsx`. The PDF export is in `dashboard.pdf`. Open the workbook and start on the Dashboard sheet. Cleaned rows are on Cleaned_Data, chart tables are on Calcs.
 
 ## 6. Key findings
 
